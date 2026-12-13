@@ -1,0 +1,7 @@
+# 줄바꿈·인코딩 규칙을 저장소에 고정 (팀원/미래의 나에게 적용됨)
+* text=auto eol=lf
+
+# 윈도우 전용 실행 파일은 변환 제외
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf

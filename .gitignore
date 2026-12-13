@@ -1,0 +1,26 @@
+# OS 쓰레기
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 에디터
+.vscode/
+.idea/
+*.swp
+
+# 임시 파일
+*.tmp
+~$*
+
+# 비밀값 — 절대 올리면 안 되는 것
+.env
+.env.*
+secrets/
+*.key
+*.pem
+credentials*
+token*
+
+# 로그 / 대용량
+*.log
+node_modules/
