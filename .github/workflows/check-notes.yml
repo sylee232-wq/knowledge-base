@@ -1,0 +1,27 @@
+name: 지식저장소 자동 검사
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  check-markdown:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 저장소 코드 가져오기
+        uses: actions/checkout@v4
+
+      - name: 마크다운 노트 개수 집계
+        run: |
+          COUNT=$(find . -name "*.md" | wc -l)
+          echo "📚 현재 누적 마크다운 문서: ${COUNT}개"
+
+      - name: 충돌 표시 기호 잔존 여부 검사
+        run: |
+          if grep -rnE "^(<<<<<<<|=======|>>>>>>>)" --include="*.md" .; then
+            echo "❌ 충돌 기호가 남아있는 파일이 있습니다! 정리 후 다시 올려주세요."
+            exit 1
+          else
+            echo "✅ 모든 마크다운 문서가 깨끗합니다!"
+          fi
