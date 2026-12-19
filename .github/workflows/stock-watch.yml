@@ -1,0 +1,69 @@
+name: 국내 주식 이익 보존 10분 감시 (08:00~20:00 KST)
+
+on:
+  schedule:
+    # 1) 월~금 08:00 ~ 08:50 KST (전날 23:00 ~ 23:50 UTC)
+    - cron: '*/10 23 * * 0-4'
+    # 2) 월~금 09:00 ~ 19:50 KST (당일 00:00 ~ 10:50 UTC)
+    - cron: '*/10 0-10 * * 1-5'
+    # 3) 월~금 20:00 KST 마감 정각 점검 (당일 11:00 UTC)
+    - cron: '0 11 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: '운영 시간(08:00~20:00) 및 휴장일 제한 무시하고 즉시 테스트 실행'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stock-watch-guardian
+  cancel-in-progress: false
+
+jobs:
+  watch-stocks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 저장소 최신 코드 가져오기
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Python 3.12 설치
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: 필요한 패키지 설치
+        run: pip install -r bot/requirements.txt
+
+      - name: 국내 주식 상태 점검 및 변화 시 텔레그램 알림
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ "${{ github.event.inputs.force }}" = "true" ]; then
+            python bot/stock_watcher.py --force
+          else
+            python bot/stock_watcher.py
+          fi
+
+      - name: 보유 주식/판정 변화 상태(bot/state.json) 자동 기록 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add bot/state.json
+          if git diff --staged --quiet; then
+            echo "상태 변화 없음 — 커밋 생략"
+          else
+            git commit -m "chore(stock): 주식 판정 및 보유 추적 상태 업데이트 [skip ci]"
+            git pull --rebase origin main
+            git push origin main
+          fi

@@ -1,0 +1,42 @@
+{
+  "mode": "HOLDING_GUARD",
+  "updated_at": "2026-12-19T19:10:49+09:00",
+  "positions": {
+    "005930": {
+      "code": "005930",
+      "name": "삼성전자",
+      "market": "KOSPI",
+      "qty": 89,
+      "avg_price": 198650.0,
+      "last_price": 177800,
+      "return_pct": -10.5,
+      "net_return_pct": -10.8,
+      "peak_price": 177800,
+      "peak_return_pct": -10.5,
+      "floor_price": 193684,
+      "breakeven_armed": false,
+      "trailing_armed": false,
+      "verdict": "STOP_LOSS",
+      "reason": "원금 보호 방어선(-2.5%) 이탈 (현재 수익률 -10.50%, 수수료 반영 -10.80%)",
+      "last_notified_at": "2026-12-19T19:10:49+09:00",
+      "updated_at": "2026-12-19T19:10:49+09:00"
+    }
+  },
+  "entries": {},
+  "history": [
+    {
+      "at": "2026-12-19T19:10:49+09:00",
+      "event": "POSITION_OPENED",
+      "code": "005930",
+      "name": "삼성전자",
+      "detail": "보유 편입 감지: 89주 @ 198,650원"
+    },
+    {
+      "at": "2026-12-19T19:10:49+09:00",
+      "event": "VERDICT_CHANGED",
+      "code": "005930",
+      "name": "삼성전자",
+      "detail": "INIT → STOP_LOSS @ 177,800원 (-10.50%)"
+    }
+  ]
+}

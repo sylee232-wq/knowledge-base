@@ -15,11 +15,14 @@ jobs:
     steps:
       - name: 저장소 코드 가져오기
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Python 3.12 설치
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: 'pip'
 
       - name: 필요한 패키지 설치
         run: pip install -r bot/requirements.txt
@@ -39,5 +42,6 @@ jobs:
             echo "변경된 리포트가 없습니다."
           else
             git commit -m "chore: 일일 브리핑 리포트 자동 생성"
-            git push
+            git pull --rebase origin main
+            git push origin main
           fi

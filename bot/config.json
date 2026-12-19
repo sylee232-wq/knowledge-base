@@ -1,12 +1,70 @@
 {
-  "stocks": [
-    { "name": "삼성전자", "symbol": "005930.KS", "currency": "KRW" },
-    { "name": "엔비디아", "symbol": "NVDA", "currency": "USD" },
-    { "name": "테슬라", "symbol": "TSLA", "currency": "USD" }
+  "_comment": "국내 주식 감시 설정. 보유 종목(holdings)은 이익 보존 감시를 수행하고, 미보유 관심 종목(watchlist)은 매수 시점 감시를 동시에 수행합니다.",
+  "watch_entry_while_holding": true,
+  "market_hours": {
+    "start": "08:00",
+    "end": "20:00",
+    "timezone": "Asia/Seoul",
+    "weekdays_only": true
+  },
+  "holdings": [
+    {
+      "code": "005930",
+      "name": "삼성전자",
+      "market": "KOSPI",
+      "qty": 54,
+      "avg_price": 198650,
+      "bought_at": "2026-04-10"
+    },
+    {
+      "code": "493810",
+      "name": "TIGER 미국AI빅테크10타겟데일리커버드콜",
+      "market": "KOSPI",
+      "qty": 5,
+      "avg_price": 13250,
+      "bought_at": "2026-11-15"
+    },
+    {
+      "code": "0162Z0",
+      "name": "RISE 삼성전자SK하이닉스채권혼합50",
+      "market": "KOSPI",
+      "qty": 10,
+      "avg_price": 13468,
+      "bought_at": "2026-11-15"
+    }
   ],
+  "watchlist": [
+    { "code": "241520", "name": "DSC인베스트먼트", "market": "KOSDAQ" },
+    { "code": "068270", "name": "셀트리온", "market": "KOSPI" }
+  ],
+  "rules": {
+    "holding": {
+      "fee_tax_buffer_pct": 0.3,
+      "tight_stop_loss_pct": -2.5,
+      "tight_stop_recover_pct": -1.5,
+      "protect_activate_pct": 2.0,
+      "breakeven_floor_pct": 0.5,
+      "trailing_activate_pct": 4.0,
+      "trailing_drop_pct": 2.0,
+      "trailing_min_profit_pct": 2.0,
+      "target_take_profit_pct": 12.0
+    },
+    "entry": {
+      "lookback_days": 20,
+      "pullback_min_pct": -4.0,
+      "pullback_max_pct": -18.0,
+      "rsi_period": 14,
+      "rsi_buy_max": 42.0,
+      "rsi_watch_max": 50.0,
+      "ma_short": 5,
+      "ma_long": 20,
+      "rebound_from_low_pct": 1.0
+    }
+  },
   "news_keywords": [
     "AI",
-    "반도체"
+    "반도체",
+    "코스피"
   ],
-  "news_limit": 3
+  "news_limit": 7
 }
