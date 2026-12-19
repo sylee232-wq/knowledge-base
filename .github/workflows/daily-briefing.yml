@@ -1,0 +1,40 @@
+name: 매일 아침 일일 브리핑 자동 생성
+
+on:
+  schedule:
+    # UTC 22:00 = 한국 시간(KST) 매일 오전 7:00
+    - cron: '0 22 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate-report:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 저장소 코드 가져오기
+        uses: actions/checkout@v4
+
+      - name: Python 3.12 설치
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 필요한 패키지 설치
+        run: pip install -r bot/requirements.txt
+
+      - name: 일일 브리핑 리포트 생성
+        run: python bot/daily_report.py
+
+      - name: 생성된 리포트 자동 커밋 및 푸시
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add reports/
+          if git diff --staged --quiet; then
+            echo "변경된 리포트가 없습니다."
+          else
+            git commit -m "chore: 일일 브리핑 리포트 자동 생성"
+            git push
+          fi
