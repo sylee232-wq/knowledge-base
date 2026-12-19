@@ -1,6 +1,8 @@
+import os
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
+import requests
 from fetch_data import get_seoul_weather, get_usd_krw
 
 KST = timezone(timedelta(hours=9))
@@ -43,12 +45,26 @@ status: auto
     return today, content
 
 
+def send_telegram(text: str) -> None:
+    token = os.environ.get("TELEGRAM_BOT_TOKEN")
+    chat_id = os.environ.get("TELEGRAM_CHAT_ID")
+    if not token or not chat_id:
+        print("ℹ️ 텔레그램 Secrets가 설정되지 않아 알림 발송을 건너뜁니다.")
+        return
+
+    url = f"https://api.telegram.org/bot{token}/sendMessage"
+    res = requests.post(url, json={"chat_id": chat_id, "text": text}, timeout=10)
+    res.raise_for_status()
+    print("📨 텔레그램 알림 발송 완료!")
+
+
 def main():
     REPORTS_DIR.mkdir(exist_ok=True)
     today, content = build_report()
     output_path = REPORTS_DIR / f"{today}-daily-briefing.md"
     output_path.write_text(content, encoding="utf-8")
     print(f"✅ 리포트 생성 완료: {output_path}")
+    send_telegram(content)
 
 
 if __name__ == "__main__":

@@ -24,7 +24,10 @@ jobs:
       - name: 필요한 패키지 설치
         run: pip install -r bot/requirements.txt
 
-      - name: 일일 브리핑 리포트 생성
+      - name: 일일 브리핑 리포트 생성 및 텔레그램 발송
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python bot/daily_report.py
 
       - name: 생성된 리포트 자동 커밋 및 푸시
