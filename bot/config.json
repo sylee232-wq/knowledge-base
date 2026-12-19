@@ -1,0 +1,12 @@
+{
+  "stocks": [
+    { "name": "삼성전자", "symbol": "005930.KS", "currency": "KRW" },
+    { "name": "엔비디아", "symbol": "NVDA", "currency": "USD" },
+    { "name": "테슬라", "symbol": "TSLA", "currency": "USD" }
+  ],
+  "news_keywords": [
+    "AI",
+    "반도체"
+  ],
+  "news_limit": 3
+}
