@@ -24,3 +24,8 @@ token*
 # 로그 / 대용량
 *.log
 node_modules/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
