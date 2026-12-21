@@ -1,6 +1,6 @@
 {
   "mode": "HOLDING_AND_ENTRY",
-  "updated_at": "2026-12-21T14:43:43+09:00",
+  "updated_at": "2026-12-21T19:00:39+09:00",
   "positions": {
     "005930": {
       "code": "005930",
@@ -8,18 +8,18 @@
       "market": "KOSPI",
       "qty": 54,
       "avg_price": 198650.0,
-      "last_price": 185800,
-      "return_pct": -6.47,
-      "net_return_pct": -6.77,
-      "peak_price": 185800,
-      "peak_return_pct": -6.47,
+      "last_price": 186400,
+      "return_pct": -6.17,
+      "net_return_pct": -6.47,
+      "peak_price": 186400,
+      "peak_return_pct": -6.17,
       "floor_price": 193684,
       "breakeven_armed": false,
       "trailing_armed": false,
       "verdict": "STOP_LOSS",
-      "reason": "원금 보호 방어선(-2.5%) 이탈 (현재 수익률 -6.47%, 수수료 반영 -6.77%)",
+      "reason": "원금 보호 방어선(-2.5%) 이탈 (현재 수익률 -6.17%, 수수료 반영 -6.47%)",
       "last_notified_at": "2026-12-19T19:10:49+09:00",
-      "updated_at": "2026-12-21T14:43:43+09:00"
+      "updated_at": "2026-12-21T19:00:39+09:00"
     },
     "493810": {
       "code": "493810",
@@ -27,18 +27,18 @@
       "market": "KOSPI",
       "qty": 5,
       "avg_price": 13250.0,
-      "last_price": 9420,
-      "return_pct": -28.91,
-      "net_return_pct": -29.21,
+      "last_price": 9410,
+      "return_pct": -28.98,
+      "net_return_pct": -29.28,
       "peak_price": 9430,
       "peak_return_pct": -28.83,
       "floor_price": 12919,
       "breakeven_armed": false,
       "trailing_armed": false,
       "verdict": "STOP_LOSS",
-      "reason": "원금 보호 방어선(-2.5%) 이탈 (현재 수익률 -28.91%, 수수료 반영 -29.21%)",
+      "reason": "원금 보호 방어선(-2.5%) 이탈 (현재 수익률 -28.98%, 수수료 반영 -29.28%)",
       "last_notified_at": "2026-12-19T19:43:45+09:00",
-      "updated_at": "2026-12-21T14:43:43+09:00"
+      "updated_at": "2026-12-21T19:00:39+09:00"
     },
     "0162Z0": {
       "code": "0162Z0",
@@ -57,7 +57,7 @@
       "verdict": "STOP_LOSS",
       "reason": "원금 보호 방어선(-2.5%) 이탈 (현재 수익률 -13.46%, 수수료 반영 -13.76%)",
       "last_notified_at": "2026-12-19T19:43:45+09:00",
-      "updated_at": "2026-12-21T14:43:43+09:00"
+      "updated_at": "2026-12-21T19:00:39+09:00"
     }
   },
   "entries": {
@@ -65,35 +65,35 @@
       "code": "241520",
       "name": "DSC인베스트먼트",
       "market": "KOSDAQ",
-      "last_price": 7060,
-      "change_pct": 3.07,
-      "rsi": 55.4,
-      "ma_short": 6968.0,
-      "ma_long": 6559.0,
+      "last_price": 7110,
+      "change_pct": 3.8,
+      "rsi": 56.06,
+      "ma_short": 6978.0,
+      "ma_long": 6561.5,
       "recent_high": 7550,
-      "pullback_from_high_pct": -6.49,
+      "pullback_from_high_pct": -5.83,
       "verdict": "WAIT",
       "score": 2,
-      "reason": "관망 (고점대비 -6.5%, RSI 55.4, MA5 6,968원)",
+      "reason": "관망 (고점대비 -5.8%, RSI 56.1, MA5 6,978원)",
       "last_notified_at": null,
-      "updated_at": "2026-12-21T14:43:43+09:00"
+      "updated_at": "2026-12-21T19:00:39+09:00"
     },
     "068270": {
       "code": "068270",
       "name": "셀트리온",
       "market": "KOSPI",
-      "last_price": 206000,
-      "change_pct": -2.6,
-      "rsi": 42.43,
-      "ma_short": 211400.0,
-      "ma_long": 217200.0,
+      "last_price": 207500,
+      "change_pct": -1.89,
+      "rsi": 43.75,
+      "ma_short": 211700.0,
+      "ma_long": 217275.0,
       "recent_high": 227500,
-      "pullback_from_high_pct": -9.45,
+      "pullback_from_high_pct": -8.79,
       "verdict": "BUY_WATCH",
       "score": 1,
-      "reason": "매수 관심(분할 진입 대기): 20일 고점 대비 -9.4% 눌림목 + RSI 42.4 중립하단",
+      "reason": "매수 관심(분할 진입 대기): 20일 고점 대비 -8.8% 눌림목 + RSI 43.8 중립하단",
       "last_notified_at": "2026-12-21T09:16:35+09:00",
-      "updated_at": "2026-12-21T14:43:43+09:00"
+      "updated_at": "2026-12-21T19:00:39+09:00"
     }
   },
   "history": [
@@ -250,6 +250,13 @@
       "code": "0162Z0",
       "name": "RISE 삼성전자SK하이닉스채권혼합50",
       "detail": "보유 중 최고가 경신: 11,655원 (-13.46%)"
+    },
+    {
+      "at": "2026-12-21T19:00:39+09:00",
+      "event": "NEW_PEAK",
+      "code": "005930",
+      "name": "삼성전자",
+      "detail": "보유 중 최고가 경신: 186,400원 (-6.17%)"
     }
   ]
 }
