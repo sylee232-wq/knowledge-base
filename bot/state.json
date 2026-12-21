@@ -1,6 +1,6 @@
 {
   "mode": "HOLDING_AND_ENTRY",
-  "updated_at": "2026-12-21T12:47:40+09:00",
+  "updated_at": "2026-12-21T13:44:56+09:00",
   "positions": {
     "005930": {
       "code": "005930",
@@ -8,18 +8,18 @@
       "market": "KOSPI",
       "qty": 54,
       "avg_price": 198650.0,
-      "last_price": 181200,
-      "return_pct": -8.78,
-      "net_return_pct": -9.08,
-      "peak_price": 181200,
-      "peak_return_pct": -8.78,
+      "last_price": 182800,
+      "return_pct": -7.98,
+      "net_return_pct": -8.28,
+      "peak_price": 182800,
+      "peak_return_pct": -7.98,
       "floor_price": 193684,
       "breakeven_armed": false,
       "trailing_armed": false,
       "verdict": "STOP_LOSS",
-      "reason": "원금 보호 방어선(-2.5%) 이탈 (현재 수익률 -8.78%, 수수료 반영 -9.08%)",
+      "reason": "원금 보호 방어선(-2.5%) 이탈 (현재 수익률 -7.98%, 수수료 반영 -8.28%)",
       "last_notified_at": "2026-12-19T19:10:49+09:00",
-      "updated_at": "2026-12-21T12:47:40+09:00"
+      "updated_at": "2026-12-21T13:44:56+09:00"
     },
     "493810": {
       "code": "493810",
@@ -27,18 +27,18 @@
       "market": "KOSPI",
       "qty": 5,
       "avg_price": 13250.0,
-      "last_price": 9430,
-      "return_pct": -28.83,
-      "net_return_pct": -29.13,
+      "last_price": 9410,
+      "return_pct": -28.98,
+      "net_return_pct": -29.28,
       "peak_price": 9430,
       "peak_return_pct": -28.83,
       "floor_price": 12919,
       "breakeven_armed": false,
       "trailing_armed": false,
       "verdict": "STOP_LOSS",
-      "reason": "원금 보호 방어선(-2.5%) 이탈 (현재 수익률 -28.83%, 수수료 반영 -29.13%)",
+      "reason": "원금 보호 방어선(-2.5%) 이탈 (현재 수익률 -28.98%, 수수료 반영 -29.28%)",
       "last_notified_at": "2026-12-19T19:43:45+09:00",
-      "updated_at": "2026-12-21T12:47:40+09:00"
+      "updated_at": "2026-12-21T13:44:56+09:00"
     },
     "0162Z0": {
       "code": "0162Z0",
@@ -46,18 +46,18 @@
       "market": "KOSPI",
       "qty": 10,
       "avg_price": 13468.0,
-      "last_price": 11560,
-      "return_pct": -14.17,
-      "net_return_pct": -14.47,
-      "peak_price": 11560,
-      "peak_return_pct": -14.17,
+      "last_price": 11585,
+      "return_pct": -13.98,
+      "net_return_pct": -14.28,
+      "peak_price": 11585,
+      "peak_return_pct": -13.98,
       "floor_price": 13131,
       "breakeven_armed": false,
       "trailing_armed": false,
       "verdict": "STOP_LOSS",
-      "reason": "원금 보호 방어선(-2.5%) 이탈 (현재 수익률 -14.17%, 수수료 반영 -14.47%)",
+      "reason": "원금 보호 방어선(-2.5%) 이탈 (현재 수익률 -13.98%, 수수료 반영 -14.28%)",
       "last_notified_at": "2026-12-19T19:43:45+09:00",
-      "updated_at": "2026-12-21T12:47:40+09:00"
+      "updated_at": "2026-12-21T13:44:56+09:00"
     }
   },
   "entries": {
@@ -65,35 +65,35 @@
       "code": "241520",
       "name": "DSC인베스트먼트",
       "market": "KOSDAQ",
-      "last_price": 7070,
-      "change_pct": 3.21,
-      "rsi": 55.54,
-      "ma_short": 6970.0,
-      "ma_long": 6559.5,
+      "last_price": 7090,
+      "change_pct": 3.5,
+      "rsi": 55.8,
+      "ma_short": 6974.0,
+      "ma_long": 6560.5,
       "recent_high": 7550,
-      "pullback_from_high_pct": -6.36,
+      "pullback_from_high_pct": -6.09,
       "verdict": "WAIT",
       "score": 2,
-      "reason": "관망 (고점대비 -6.4%, RSI 55.5, MA5 6,970원)",
+      "reason": "관망 (고점대비 -6.1%, RSI 55.8, MA5 6,974원)",
       "last_notified_at": null,
-      "updated_at": "2026-12-21T12:47:40+09:00"
+      "updated_at": "2026-12-21T13:44:56+09:00"
     },
     "068270": {
       "code": "068270",
       "name": "셀트리온",
       "market": "KOSPI",
-      "last_price": 207000,
-      "change_pct": -2.13,
-      "rsi": 43.3,
-      "ma_short": 211600.0,
-      "ma_long": 217250.0,
+      "last_price": 206500,
+      "change_pct": -2.36,
+      "rsi": 42.86,
+      "ma_short": 211500.0,
+      "ma_long": 217225.0,
       "recent_high": 227500,
-      "pullback_from_high_pct": -9.01,
+      "pullback_from_high_pct": -9.23,
       "verdict": "BUY_WATCH",
       "score": 1,
-      "reason": "매수 관심(분할 진입 대기): 20일 고점 대비 -9.0% 눌림목 + RSI 43.3 중립하단",
+      "reason": "매수 관심(분할 진입 대기): 20일 고점 대비 -9.2% 눌림목 + RSI 42.9 중립하단",
       "last_notified_at": "2026-12-21T09:16:35+09:00",
-      "updated_at": "2026-12-21T12:47:40+09:00"
+      "updated_at": "2026-12-21T13:44:56+09:00"
     }
   },
   "history": [
@@ -222,6 +222,20 @@
       "code": "0162Z0",
       "name": "RISE 삼성전자SK하이닉스채권혼합50",
       "detail": "보유 중 최고가 경신: 11,560원 (-14.17%)"
+    },
+    {
+      "at": "2026-12-21T13:44:56+09:00",
+      "event": "NEW_PEAK",
+      "code": "005930",
+      "name": "삼성전자",
+      "detail": "보유 중 최고가 경신: 182,800원 (-7.98%)"
+    },
+    {
+      "at": "2026-12-21T13:44:56+09:00",
+      "event": "NEW_PEAK",
+      "code": "0162Z0",
+      "name": "RISE 삼성전자SK하이닉스채권혼합50",
+      "detail": "보유 중 최고가 경신: 11,585원 (-13.98%)"
     }
   ]
 }
